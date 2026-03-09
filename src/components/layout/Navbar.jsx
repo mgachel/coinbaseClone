@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import CoinLogo from "../../assets/coinbaseLogo.svg"
-
+//uu
 function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false);
 
